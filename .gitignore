@@ -1,0 +1,73 @@
+# ---------------------------------------------------------------------------
+# Files that MUST be committed (docs / metadata / scripts):
+#   LICENSE  ATTRIBUTION.md  README.md  BENCHMARK.md  BUILD-REPORT.md
+#   WIRING-AND-HOSTING.md  LOCAL-TESTING.md  manifest.json  vocab.txt
+#   test_local.py  bench_fleurs.py  .gitignore
+#
+# Model weights are NOT committed. GitHub rejects any file over 100 MiB,
+# and encoder-model.int8.onnx alone is 610 MB. Upload the four weight files
+# as GitHub Release assets instead (see WIRING-AND-HOSTING.md).
+# ---------------------------------------------------------------------------
+
+# Model weights (any format) — Release assets only
+*.onnx
+*.onnx.data
+*.onnx.pb
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.tflite
+
+# Benchmark data — downloaded on demand by bench_fleurs.py (~150–285 MB)
+*.parquet
+*.arrow
+*.npy
+*.npz
+
+# Local test audio (yours, not the model's)
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.opus
+
+# Benchmark / build scratch dirs
+.bench/
+.sravaani-work/
+.tts-tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Download scratch, logs, progress files
+*.part
+*.tmp
+*.log
+*.status
+*.swp
+
+# Secrets — never commit tokens or keys
+.env
+.env.*
+*.key
+*.pem
+
+# Editor / OS clutter
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local copies of the bundle itself
+*.zip
+*.7z
+*.tar
+*.tar.gz

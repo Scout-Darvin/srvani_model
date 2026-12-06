@@ -1,0 +1,45 @@
+{
+  "id": "sravaani-1.0-int8",
+  "display_name": "SraVaani 1.0 (Indian Languages)",
+  "languages": 65,
+  "sample_rate": 16000,
+  "quantization": {
+    "scheme": "dynamic-int8",
+    "per_channel": true,
+    "op_types": [
+      "MatMul",
+      "Gemm"
+    ]
+  },
+  "vocab_size": 5000,
+  "blank_id": 5000,
+  "durations": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "subsampling_factor": 8,
+  "files": {
+    "nemo128.onnx": {
+      "bytes": 2240814,
+      "sha256": "085a685ee4fada6c04dd594584cdecd19a150714b37e490e1c06d648c411d99f"
+    },
+    "encoder-model.int8.onnx": {
+      "bytes": 638901901,
+      "sha256": "bef8cd29f9d68d13c65883aa714e883d05f438eb82e2bfc78cd11230567b4561"
+    },
+    "decoder_joint-model.int8.onnx": {
+      "bytes": 20461221,
+      "sha256": "0c59d1badf4ca6f06c1a29f1867e636081b8fef2c46612ddf8ebb9398f79d648"
+    },
+    "vocab.txt": {
+      "bytes": 68907,
+      "sha256": "4febd6ca726ff72bcf14773b25664f424c0ff41e4f60c5537688aaa2e6b40b4f"
+    }
+  },
+  "total_bytes": 661672843,
+  "license": "MIT",
+  "attribution": "SraVaani 1.0, ARTPARK-IISc and SPIRE Lab IISc (arXiv:2608.08235)"
+}
